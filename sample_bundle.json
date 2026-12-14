@@ -1,0 +1,1 @@
+{"agent":"HackDzatai — Stellar Evidence Agent","claim":"Evidence bundle anchored on Stellar testnet for Stellar Hacks: Full Orbit","created":"2026-12-14","items":[{"text":"Bundle contents stay off-chain; only the SHA-256 hash is anchored.","type":"note"},{"text":"Verifier recomputes the hash and compares it to the on-chain memo.","type":"check"}]}
